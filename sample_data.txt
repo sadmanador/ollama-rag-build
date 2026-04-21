@@ -1,0 +1,10 @@
+LangChain is a framework designed to facilitate the creation of applications using large language models (LLMs).
+It provides tools for document loading, text splitting, vector stores, and retrieval chains.
+RAG stands for Retrieval-Augmented Generation, which combines LLMs with external data sources.
+Gemini is Google's most capable AI model, accessible via API.
+Ollama is a tool that allows you to run open-source large language models locally.
+The 'phi' model is a lightweight LLM developed by Microsoft, often used for local experimentation.
+ChromaDB is an open-source embedding database used for building AI applications with embeddings.
+Vector stores allow for efficient similarity search over high-dimensional data.
+In a RAG system, the retrieval step finds relevant context, which is then passed to the LLM to generate an answer.
+This project demonstrates how to build RAG systems using both cloud-based and local AI models.

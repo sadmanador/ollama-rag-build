@@ -1,0 +1,26 @@
+# Soccer Fundamentals (Association Football)
+
+Soccer, also known as association football, is the world's most popular sport. It is played by two teams of 11 players on a rectangular field called a pitch.
+
+## Core Rules
+- **Objective:** The goal is to kick the ball into the opposing team's goal.
+- **Hands:** Players are strictly forbidden from using their hands or arms to touch the ball, except for the goalkeeper within their own penalty area.
+- **Match Duration:** A standard match lasts 90 minutes, divided into two 45-minute halves.
+- **Scoring:** Each goal counts as 1 point.
+
+## Player Positions
+- **Goalkeeper:** The last line of defense, the only player allowed to use hands (in the box).
+- **Defenders:** Positioned in front of the goalkeeper, they try to prevent attackers from scoring.
+- **Midfielders:** Play in the middle of the field; they link defense and attack.
+- **Forwards (Strikers):** Responsible for scoring goals.
+
+## Important Terms
+- **Corner Kick:** Awarded when the ball goes over the goal line, having last been touched by a defender.
+- **Penalty Kick:** A direct shot at goal from 12 yards out, awarded for a foul inside the penalty area.
+- **Offside:** A rule preventing attacking players from gaining an unfair advantage by being behind the second-to-last defender when the ball is played to them.
+- **Yellow/Red Cards:** Penalties for fouls or unsporting behavior. A red card results in the player being sent off.
+
+## Major Tournaments
+- **FIFA World Cup:** The most prestigious international soccer tournament, held every four years.
+- **UEFA Champions League:** The top club competition in Europe.
+- **Premier League:** The top tier of the English soccer league system.
